@@ -12,6 +12,8 @@
 
 TV와 오디오가 각각 `Remocon`을 구현하면, 두 클래스는 리모컨 기능을 제공한다는 같은 규칙을 따르게 된다.
 
+![인터페이스 구현과 다형성](https://raw.githubusercontent.com/sky688372-wq/JAVA-/main/ch05/images/interface-polymorphism.svg)
+
 > [Remocon 인터페이스 전체 코드 보기](https://github.com/sky688372-wq/JAVA-/blob/main/ch05/src/inter01/Remocon.java) · [TV 구현 코드 보기](https://github.com/sky688372-wq/JAVA-/blob/main/ch05/src/inter01/Tv.java) · [Audio 구현 코드 보기](https://github.com/sky688372-wq/JAVA-/blob/main/ch05/src/inter01/Audio.java)
 
 ```java
@@ -25,7 +27,7 @@ public interface Remocon {
 }
 ```
 
-`Remocon`은 전원 켜기, 전원 끄기, 볼륨 설정 기능을 선언한다. `Tv`와 `Audio`는 이 메서드들을 각 기기의 동작에 맞게 구현한다. 수업 실습 파일의 메서드 이름 `turnoOff`, `setVolum`은 철자 그대로 링크된 원본 코드에 맞췄다.
+`Remocon`은 전원 켜기, 전원 끄기, 볼륨 설정 기능을 선언한다. `Tv`와 `Audio`는 이 메서드들을 각 기기의 동작에 맞게 구현한다. 수업 실습 파일의 메서드 이름 `turnoOff`, `setVolum`은 링크된 원본 코드의 철자를 따랐다.
 
 그러면 자연스럽게 이런 의문이 생긴다.
 
@@ -43,6 +45,8 @@ public interface Remocon {
 | 생성자 | 가질 수 있음 | 가질 수 없음 |
 | 메서드 구현 | 추상 메서드와 일반 메서드 모두 가능 | 추상 메서드와 `default`, `static` 메서드 등 가능 |
 | 클래스에서 적용하는 개수 | 클래스는 클래스 하나만 상속 가능 | 클래스는 인터페이스 여러 개 구현 가능 |
+
+![추상 클래스와 인터페이스 비교](https://raw.githubusercontent.com/sky688372-wq/JAVA-/main/ch05/images/interface-vs-abstract.svg)
 
 수업 실습의 `Device`는 출력 기능을 갖는 기기의 추상 기반이고, `Connectable`은 USB로 연결할 수 있다는 기능 규칙이다. 프린터와 USB 메모리는 서로 다른 기기지만 둘 다 `Device`이면서 `Connectable`일 수 있다.
 
@@ -155,7 +159,7 @@ public class Driver {
 
 | 상황 | 인터페이스를 사용하면 좋은 이유 |
 |---|---|
-| 서로 다른 클래스가 같은 기능을 제공해야 함 | 공통된 메서드 규칙을 강제할 수 있음 |
+| 서로 다른 클래스가 같은 기능을 제공해야 함 | 공통된 메서드 규칙을 적용할 수 있음 |
 | 사용하는 코드가 구체 클래스에 묶이지 않도록 하고 싶음 | 매개변수나 변수 타입을 인터페이스로 둘 수 있음 |
 | 나중에 구현 클래스를 더 추가할 수 있음 | 기존 호출 코드를 바꾸지 않고 새 구현을 전달할 수 있음 |
 
@@ -168,6 +172,8 @@ public class Driver {
 ## 2. 인터페이스가 가질 수 있는 멤버
 
 인터페이스의 멤버는 클래스와 규칙이 다르다. 특히 필드가 모두 상수라는 점과 메서드 종류를 구분하는 것이 중요하다.
+
+![인터페이스의 멤버](https://raw.githubusercontent.com/sky688372-wq/JAVA-/main/ch05/images/interface-members.svg)
 
 ### (1) 상수 필드
 
@@ -230,7 +236,7 @@ public interface Flyable {
 
 Java 9부터 인터페이스 내부에서 사용할 `private` 메서드를 선언할 수 있다. `default`나 `static` 메서드에서 반복되는 코드를 분리할 때 쓰며, 구현 클래스에서는 직접 호출할 수 없다.
 
-| 멤버 | 핵심 규칙 | 사용할 때 기억할 점 |
+| 멤버 | 핵심 규칙 | 기억할 점 |
 |---|---|---|
 | 필드 | 자동으로 `public static final` | 상수이며 선언과 동시에 초기화 |
 | 추상 메서드 | 기본적으로 `public abstract` | 구현 클래스가 구현 |
@@ -329,13 +335,13 @@ public void drive(Vehicle vehicle) {
 
 `Driver`는 버스와 택시를 각각 받는 메서드를 따로 만들 필요가 없다. `Vehicle`을 구현한 객체라면 `drive()`에 전달할 수 있다.
 
-### (3) 인터페이스 타입에서 호출 가능한 범위
+### (3) 인터페이스 타입에서 호출할 수 있는 범위
 
 참조 변수의 타입이 인터페이스라면 그 인터페이스에 선언된 메서드를 호출할 수 있다. 실제 객체의 클래스에만 있는 별도 메서드는 인터페이스 타입 변수를 통해 바로 호출할 수 없다.
 
 > [Vehicle.java](https://github.com/sky688372-wq/JAVA-/blob/main/ch05/src/inter08/Vehicle.java) · [Bus.java](https://github.com/sky688372-wq/JAVA-/blob/main/ch05/src/inter08/Bus.java) · [VeicleTest.java](https://github.com/sky688372-wq/JAVA-/blob/main/ch05/src/inter08/VeicleTest.java)
 
-예를 들어 `Bus`에만 있는 `checkFair()`가 `Vehicle`에 선언되어 있지 않다면, `Vehicle` 타입 변수에서 `checkFair()`를 바로 호출할 수 없다. 다만 공통적으로 필요한 기능이라면 인터페이스에 선언하는 것이 적절한지 먼저 생각해 볼 수 있다.
+예를 들어 `Bus`에만 있는 `checkFair()`가 `Vehicle`에 선언되어 있지 않다면 `Vehicle` 타입 변수에서 `checkFair()`를 바로 호출할 수 없다. 공통으로 필요한 기능이라면 인터페이스에 선언하는 것이 적절한지 생각해 볼 수 있다.
 
 ---
 
@@ -379,6 +385,8 @@ interface C extends A, B {
 
 `C`는 `mC()`뿐 아니라 `A`의 `mA()`와 `B`의 `mB()`도 이어받는다. 따라서 `C`를 구현하는 클래스는 세 메서드를 모두 구현해야 한다.
 
+![인터페이스 다중 구현과 상속](https://raw.githubusercontent.com/sky688372-wq/JAVA-/main/ch05/images/interface-composition.svg)
+
 ### (3) `extends`와 `implements` 순서
 
 클래스가 부모 클래스를 상속하면서 인터페이스도 구현할 때는 `extends`가 먼저 오고 `implements`가 뒤에 온다.
@@ -387,7 +395,7 @@ interface C extends A, B {
 
 ```java
 class Hpprinter extends Device implements Connectable {
-    // Device의 추상 메서드와 Connectable의 추상 메서드를 구현
+    // Device와 Connectable이 요구하는 메서드를 구현
 }
 ```
 
@@ -407,7 +415,7 @@ class Hpprinter extends Device implements Connectable {
 
 > 추상 클래스는 **공통점을 모아 만든 부모**, 인터페이스는 클래스가 맡을 수 있는 **기능 역할의 약속**이라고 기억하면 구분하기 쉽다.
 
-둘은 함께 사용할 수 있다. 예를 들어 프린터는 `Device`라는 공통 부모를 상속하면서, `Connectable`과 같은 여러 기능 인터페이스를 구현할 수 있다.
+둘은 함께 사용할 수 있다. 예를 들어 프린터는 `Device`라는 공통 부모를 상속하면서 `Connectable`과 같은 기능 인터페이스도 구현할 수 있다.
 
 ---
 
@@ -420,9 +428,9 @@ class Hpprinter extends Device implements Connectable {
 | 클래스의 상속과 구현 순서 | `extends 부모클래스 implements 인터페이스` |
 | 인터페이스 필드 | 모두 `public static final` 상수 |
 | 일반 추상 메서드 | 기본적으로 `public abstract`, 구현 클래스에서 `public`으로 구현 |
-| 생성자와 객체 생성 | 인터페이스는 생성자 및 직접 객체 생성 불가 |
+| 생성자와 객체 생성 | 인터페이스는 생성자와 직접 객체 생성 불가 |
 | 다중 관계 | 클래스는 여러 인터페이스 구현 가능, 인터페이스도 여러 인터페이스 상속 가능 |
 | 인터페이스 타입 변수 | 선언된 인터페이스 멤버만 바로 호출 가능 |
-| default 메서드 충돌 | 구현 클래스가 오버라이딩해 해결 |
+| `default` 메서드 충돌 | 구현 클래스가 오버라이딩해 해결 |
 
 > **추상 클래스는 공통 상태와 구현을 물려주고, 인터페이스는 타입이 달라도 공통 기능을 약속한다.** 문제에서 “무엇을 공유하는가?”와 “어떤 기능을 할 수 있는가?”를 구분해 보자.
