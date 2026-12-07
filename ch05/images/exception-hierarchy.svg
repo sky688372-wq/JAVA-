@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="650" viewBox="0 0 1200 650" role="img" aria-labelledby="title desc">
+  <title id="title">Java 예외 클래스 계층</title>
+  <desc id="desc">Throwable은 Error와 Exception으로 나뉘고, Exception 아래에는 RuntimeException과 일반 checked 예외가 있다.</desc>
+  <rect width="1200" height="650" rx="28" fill="#F7F9FC"/>
+  <text x="600" y="65" text-anchor="middle" font-family="Pretendard, Noto Sans KR, sans-serif" font-size="34" font-weight="700" fill="#192230">Java 예외 클래스 계층</text>
+  <rect x="455" y="100" width="290" height="68" rx="16" fill="#E9EEF5" stroke="#AAB5C5" stroke-width="2"/>
+  <text x="600" y="143" text-anchor="middle" font-family="Pretendard, Noto Sans KR, sans-serif" font-size="25" font-weight="700" fill="#344054">Throwable</text>
+  <path d="M600 168v38M300 206h600M300 206v31M900 206v31" fill="none" stroke="#98A2B3" stroke-width="4"/>
+  <rect x="170" y="238" width="260" height="70" rx="16" fill="#FFF0ED" stroke="#F2B8AC" stroke-width="2"/>
+  <text x="300" y="281" text-anchor="middle" font-family="Pretendard, Noto Sans KR, sans-serif" font-size="25" font-weight="700" fill="#A23B2A">Error</text>
+  <text x="300" y="340" text-anchor="middle" font-family="Pretendard, Noto Sans KR, sans-serif" font-size="17" fill="#667085">심각한 시스템 문제</text>
+  <rect x="770" y="238" width="260" height="70" rx="16" fill="#EAF1FF" stroke="#B8CCF5" stroke-width="2"/>
+  <text x="900" y="281" text-anchor="middle" font-family="Pretendard, Noto Sans KR, sans-serif" font-size="25" font-weight="700" fill="#244B91">Exception</text>
+  <path d="M900 308v42M735 350h330M735 350v31M1065 350v31" fill="none" stroke="#7798D7" stroke-width="4"/>
+  <rect x="585" y="382" width="300" height="68" rx="16" fill="#F0EDFF" stroke="#CDC3F4" stroke-width="2"/>
+  <text x="735" y="424" text-anchor="middle" font-family="Pretendard, Noto Sans KR, sans-serif" font-size="23" font-weight="700" fill="#57439A">RuntimeException</text>
+  <rect x="915" y="382" width="300" height="68" rx="16" fill="#E8F6F0" stroke="#A8D9C1" stroke-width="2"/>
+  <text x="1065" y="424" text-anchor="middle" font-family="Pretendard, Noto Sans KR, sans-serif" font-size="21" font-weight="700" fill="#287453">일반 예외 (checked)</text>
+  <text x="735" y="488" text-anchor="middle" font-family="Pretendard, Noto Sans KR, sans-serif" font-size="17" fill="#667085">실행 예외 · 처리 선언을 강제하지 않음</text>
+  <text x="1065" y="488" text-anchor="middle" font-family="Pretendard, Noto Sans KR, sans-serif" font-size="17" fill="#667085">컴파일러가 처리 또는 선언을 요구</text>
+  <rect x="555" y="525" width="360" height="70" rx="14" fill="#FFFFFF" stroke="#CDC3F4" stroke-width="2"/>
+  <text x="735" y="553" text-anchor="middle" font-family="Pretendard, Noto Sans KR, sans-serif" font-size="17" fill="#344054">ArrayIndexOutOfBoundsException</text>
+  <text x="735" y="579" text-anchor="middle" font-family="Pretendard, Noto Sans KR, sans-serif" font-size="17" fill="#344054">NumberFormatException</text>
+  <rect x="935" y="525" width="260" height="70" rx="14" fill="#FFFFFF" stroke="#A8D9C1" stroke-width="2"/>
+  <text x="1065" y="567" text-anchor="middle" font-family="Pretendard, Noto Sans KR, sans-serif" font-size="18" fill="#344054">ClassNotFoundException</text>
+</svg>

@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="600" viewBox="0 0 1200 600" role="img" aria-labelledby="title desc">
+  <title id="title">추상 클래스와 인터페이스 비교</title>
+  <desc id="desc">추상 클래스는 관련 클래스의 공통 상태와 동작을 제공하고, 인터페이스는 클래스가 할 수 있는 기능의 규칙을 정의한다.</desc>
+  <rect width="1200" height="600" rx="28" fill="#F7F9FC"/>
+  <text x="600" y="68" text-anchor="middle" font-family="Pretendard, Noto Sans KR, sans-serif" font-size="34" font-weight="700" fill="#192230">추상 클래스와 인터페이스</text>
+  <rect x="55" y="112" width="530" height="415" rx="22" fill="#FFFFFF" stroke="#B8CCF5" stroke-width="3"/>
+  <rect x="615" y="112" width="530" height="415" rx="22" fill="#FFFFFF" stroke="#CDC3F4" stroke-width="3"/>
+  <rect x="55" y="112" width="530" height="82" rx="22" fill="#EAF1FF"/>
+  <rect x="615" y="112" width="530" height="82" rx="22" fill="#F0EDFF"/>
+  <text x="320" y="164" text-anchor="middle" font-family="Pretendard, Noto Sans KR, sans-serif" font-size="28" font-weight="700" fill="#244B91">추상 클래스</text>
+  <text x="880" y="164" text-anchor="middle" font-family="Pretendard, Noto Sans KR, sans-serif" font-size="28" font-weight="700" fill="#57439A">인터페이스</text>
+  <text x="320" y="245" text-anchor="middle" font-family="Pretendard, Noto Sans KR, sans-serif" font-size="23" font-weight="700" fill="#192230">공통 기반을 물려줌</text>
+  <text x="880" y="245" text-anchor="middle" font-family="Pretendard, Noto Sans KR, sans-serif" font-size="23" font-weight="700" fill="#192230">기능 역할을 약속함</text>
+  <rect x="145" y="276" width="350" height="64" rx="14" fill="#EAF1FF"/>
+  <text x="320" y="317" text-anchor="middle" font-family="Pretendard, Noto Sans KR, sans-serif" font-size="22" fill="#244B91">Device</text>
+  <path d="M320 341v38M220 379h200M220 379v27M420 379v27" fill="none" stroke="#7798D7" stroke-width="4"/>
+  <rect x="130" y="405" width="180" height="58" rx="13" fill="#F4F7FD" stroke="#B8CCF5" stroke-width="2"/>
+  <rect x="330" y="405" width="180" height="58" rx="13" fill="#F4F7FD" stroke="#B8CCF5" stroke-width="2"/>
+  <text x="220" y="442" text-anchor="middle" font-family="Pretendard, Noto Sans KR, sans-serif" font-size="19" fill="#344054">프린터</text>
+  <text x="420" y="442" text-anchor="middle" font-family="Pretendard, Noto Sans KR, sans-serif" font-size="19" fill="#344054">USB 메모리</text>
+  <text x="320" y="493" text-anchor="middle" font-family="Pretendard, Noto Sans KR, sans-serif" font-size="17" fill="#667085">공통 상태 · 생성자 · 기본 동작</text>
+  <rect x="765" y="276" width="230" height="64" rx="14" fill="#F0EDFF"/>
+  <text x="880" y="317" text-anchor="middle" font-family="Pretendard, Noto Sans KR, sans-serif" font-size="22" fill="#57439A">Connectable</text>
+  <path d="M880 341v38M780 379h200M780 379v27M980 379v27" fill="none" stroke="#9C8BD7" stroke-width="4"/>
+  <rect x="690" y="405" width="180" height="58" rx="13" fill="#F8F6FF" stroke="#CDC3F4" stroke-width="2"/>
+  <rect x="890" y="405" width="180" height="58" rx="13" fill="#F8F6FF" stroke="#CDC3F4" stroke-width="2"/>
+  <text x="780" y="442" text-anchor="middle" font-family="Pretendard, Noto Sans KR, sans-serif" font-size="19" fill="#344054">프린터</text>
+  <text x="980" y="442" text-anchor="middle" font-family="Pretendard, Noto Sans KR, sans-serif" font-size="19" fill="#344054">USB 메모리</text>
+  <text x="880" y="493" text-anchor="middle" font-family="Pretendard, Noto Sans KR, sans-serif" font-size="17" fill="#667085">서로 다른 클래스에 같은 기능 규칙 적용</text>
+</svg>

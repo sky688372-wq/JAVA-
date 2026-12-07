@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="650" viewBox="0 0 1200 650" role="img" aria-labelledby="title desc">
+  <title id="title">try-catch-finally 예외 흐름</title>
+  <desc id="desc">try 블록을 실행하고 예외 발생 여부에 따라 catch를 실행한 뒤 finally를 거쳐 다음 코드로 이동한다.</desc>
+  <defs><marker id="arrow" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto"><path d="M0,0 L12,6 L0,12 z" fill="#667085"/></marker></defs>
+  <rect width="1200" height="650" rx="28" fill="#F7F9FC"/>
+  <text x="600" y="65" text-anchor="middle" font-family="Pretendard, Noto Sans KR, sans-serif" font-size="34" font-weight="700" fill="#192230">try-catch-finally 실행 흐름</text>
+  <rect x="455" y="105" width="290" height="72" rx="18" fill="#EAF1FF" stroke="#B8CCF5" stroke-width="2"/>
+  <text x="600" y="151" text-anchor="middle" font-family="Pretendard, Noto Sans KR, sans-serif" font-size="25" font-weight="700" fill="#244B91">try 실행</text>
+  <path d="M600 177v52" stroke="#667085" stroke-width="4" marker-end="url(#arrow)"/>
+  <path d="M600 230l150 78-150 78-150-78z" fill="#FFFFFF" stroke="#C7CDD6" stroke-width="2"/>
+  <text x="600" y="301" text-anchor="middle" font-family="Pretendard, Noto Sans KR, sans-serif" font-size="20" fill="#344054">예외 발생?</text>
+  <path d="M450 308H260v80" fill="none" stroke="#667085" stroke-width="4" marker-end="url(#arrow)"/>
+  <text x="335" y="291" text-anchor="middle" font-family="Pretendard, Noto Sans KR, sans-serif" font-size="17" fill="#667085">아니오</text>
+  <path d="M750 308H940v80" fill="none" stroke="#667085" stroke-width="4" marker-end="url(#arrow)"/>
+  <text x="850" y="291" text-anchor="middle" font-family="Pretendard, Noto Sans KR, sans-serif" font-size="17" fill="#667085">예</text>
+  <rect x="105" y="390" width="310" height="76" rx="18" fill="#E8F6F0" stroke="#A8D9C1" stroke-width="2"/>
+  <text x="260" y="437" text-anchor="middle" font-family="Pretendard, Noto Sans KR, sans-serif" font-size="23" font-weight="700" fill="#287453">try 나머지 실행</text>
+  <rect x="785" y="390" width="310" height="76" rx="18" fill="#FFF2E5" stroke="#F0C99A" stroke-width="2"/>
+  <text x="940" y="437" text-anchor="middle" font-family="Pretendard, Noto Sans KR, sans-serif" font-size="23" font-weight="700" fill="#9A5B14">일치하는 catch 실행</text>
+  <path d="M260 466v53h340M940 466v53H600" fill="none" stroke="#667085" stroke-width="4" marker-end="url(#arrow)"/>
+  <rect x="455" y="530" width="290" height="68" rx="18" fill="#F0EDFF" stroke="#CDC3F4" stroke-width="2"/>
+  <text x="600" y="573" text-anchor="middle" font-family="Pretendard, Noto Sans KR, sans-serif" font-size="23" font-weight="700" fill="#57439A">finally 실행</text>
+  <text x="600" y="625" text-anchor="middle" font-family="Pretendard, Noto Sans KR, sans-serif" font-size="16" fill="#667085">예외가 없어도 실행 · catch에서 return해도 실행</text>
+</svg>
