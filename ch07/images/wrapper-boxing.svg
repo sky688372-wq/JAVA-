@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="430" viewBox="0 0 1000 430">
+<rect width="1000" height="430" rx="28" fill="#f8fafc"/>
+<text x="500" y="52" text-anchor="middle" font-family="Arial,sans-serif" font-size="30" font-weight="700" fill="#172554">래퍼 클래스와 박싱·언박싱</text>
+<g font-family="Arial,sans-serif" text-anchor="middle">
+<rect x="70" y="125" width="230" height="95" rx="18" fill="#dbeafe" stroke="#60a5fa" stroke-width="2"/><text x="185" y="165" font-size="24" font-weight="700" fill="#1e3a8a">기본형</text><text x="185" y="197" font-size="20" fill="#1e3a8a">int value = 55</text>
+<rect x="385" y="125" width="230" height="95" rx="18" fill="#fef3c7" stroke="#fbbf24" stroke-width="2"/><text x="500" y="165" font-size="24" font-weight="700" fill="#92400e">래퍼 객체</text><text x="500" y="197" font-size="20" fill="#92400e">Integer object</text>
+<rect x="700" y="125" width="230" height="95" rx="18" fill="#dcfce7" stroke="#4ade80" stroke-width="2"/><text x="815" y="165" font-size="24" font-weight="700" fill="#166534">문자열</text><text x="815" y="197" font-size="20" fill="#166534">"55"</text>
+<path d="M300 157H380" stroke="#64748b" stroke-width="3" marker-end="url(#a)"/><text x="340" y="142" font-size="15" fill="#475569">박싱</text>
+<path d="M380 195H300" stroke="#64748b" stroke-width="3" marker-end="url(#a)"/><text x="340" y="220" font-size="15" fill="#475569">언박싱</text>
+<path d="M700 173H620" stroke="#64748b" stroke-width="3" marker-end="url(#a)"/><text x="660" y="151" font-size="15" fill="#475569">parseInt()</text>
+<rect x="185" y="285" width="630" height="80" rx="16" fill="#fff" stroke="#cbd5e1" stroke-width="2"/><text x="500" y="318" font-size="19" font-weight="700" fill="#334155">자동 박싱·언박싱</text><text x="500" y="345" font-size="17" fill="#475569">Integer number = 55;  ·  int primitive = number;</text>
+</g><defs><marker id="a" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0 0L0 6L9 3z" fill="#64748b"/></marker></defs>
+</svg>
