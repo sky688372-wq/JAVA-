@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="370" viewBox="0 0 1000 370">
+<rect width="1000" height="370" rx="28" fill="#f8fafc"/><text x="500" y="55" text-anchor="middle" font-family="Arial,sans-serif" font-size="30" font-weight="700" fill="#172554">throws로 예외를 호출자에게 전달하기</text>
+<g font-family="Arial,sans-serif" text-anchor="middle"><rect x="70" y="140" width="220" height="105" rx="18" fill="#fee2e2" stroke="#f87171" stroke-width="2"/><text x="180" y="180" font-size="25" font-weight="700" fill="#991b1b">m2()</text><text x="180" y="213" font-size="17" fill="#991b1b">예외 발생 · throws 선언</text>
+<rect x="390" y="140" width="220" height="105" rx="18" fill="#fef3c7" stroke="#fbbf24" stroke-width="2"/><text x="500" y="180" font-size="25" font-weight="700" fill="#92400e">m1()</text><text x="500" y="213" font-size="17" fill="#92400e">m2() 호출 · throws 선언</text>
+<rect x="710" y="140" width="220" height="105" rx="18" fill="#dcfce7" stroke="#4ade80" stroke-width="2"/><text x="820" y="180" font-size="25" font-weight="700" fill="#166534">m3()</text><text x="820" y="213" font-size="17" fill="#166534">m1() 호출 · try-catch 처리</text></g>
+<g stroke="#64748b" stroke-width="3" fill="none" marker-end="url(#a)"><path d="M290 170H386"/><path d="M610 170H706"/></g><defs><marker id="a" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0 0L0 6L9 3z" fill="#64748b"/></marker></defs>
+<text x="500" y="300" text-anchor="middle" font-family="Arial,sans-serif" font-size="18" fill="#475569">예외는 호출한 메서드 방향으로 전달되고, 처리하는 곳에서 catch된다.</text>
+</svg>
