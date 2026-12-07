@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="560" viewBox="0 0 1200 560" role="img" aria-labelledby="title desc">
+  <title id="title">인터페이스 구현과 다형성</title>
+  <desc id="desc">Remocon 인터페이스 규칙을 TV와 Audio가 각각 구현하고, Remocon 타입 변수로 두 객체를 같은 방식으로 호출한다.</desc>
+  <defs><marker id="arrow" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto"><path d="M0,0 L12,6 L0,12 z" fill="#667085"/></marker></defs>
+  <rect width="1200" height="560" rx="28" fill="#F7F9FC"/>
+  <text x="600" y="64" text-anchor="middle" font-family="Pretendard, Noto Sans KR, sans-serif" font-size="34" font-weight="700" fill="#192230">인터페이스 구현과 다형성</text>
+  <rect x="410" y="100" width="380" height="86" rx="18" fill="#F0EDFF" stroke="#CDC3F4" stroke-width="2"/>
+  <text x="600" y="138" text-anchor="middle" font-family="Pretendard, Noto Sans KR, sans-serif" font-size="24" font-weight="700" fill="#57439A">Remocon 인터페이스</text>
+  <text x="600" y="166" text-anchor="middle" font-family="Pretendard, Noto Sans KR, sans-serif" font-size="17" fill="#667085">turnOn() · turnOff() · setVolume()</text>
+  <path d="M500 186L315 260M700 186L885 260" fill="none" stroke="#8B83B9" stroke-width="4" marker-end="url(#arrow)"/>
+  <rect x="125" y="268" width="380" height="88" rx="18" fill="#EAF1FF" stroke="#B8CCF5" stroke-width="2"/>
+  <rect x="695" y="268" width="380" height="88" rx="18" fill="#E8F6F0" stroke="#A8D9C1" stroke-width="2"/>
+  <text x="315" y="307" text-anchor="middle" font-family="Pretendard, Noto Sans KR, sans-serif" font-size="25" font-weight="700" fill="#244B91">Tv</text>
+  <text x="315" y="335" text-anchor="middle" font-family="Pretendard, Noto Sans KR, sans-serif" font-size="17" fill="#667085">기능을 TV 방식으로 구현</text>
+  <text x="885" y="307" text-anchor="middle" font-family="Pretendard, Noto Sans KR, sans-serif" font-size="25" font-weight="700" fill="#287453">Audio</text>
+  <text x="885" y="335" text-anchor="middle" font-family="Pretendard, Noto Sans KR, sans-serif" font-size="17" fill="#667085">기능을 오디오 방식으로 구현</text>
+  <path d="M315 356v54h285M885 356v54H600" fill="none" stroke="#667085" stroke-width="4" marker-end="url(#arrow)"/>
+  <rect x="350" y="418" width="500" height="86" rx="18" fill="#FFFFFF" stroke="#C7CDD6" stroke-width="2"/>
+  <text x="600" y="454" text-anchor="middle" font-family="Pretendard, Noto Sans KR, sans-serif" font-size="22" font-weight="700" fill="#344054">Remocon remocon</text>
+  <text x="600" y="482" text-anchor="middle" font-family="Pretendard, Noto Sans KR, sans-serif" font-size="17" fill="#667085">실제 객체에 따라 TV 또는 Audio 동작 실행</text>
+</svg>

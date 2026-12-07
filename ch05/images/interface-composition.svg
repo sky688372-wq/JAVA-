@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="620" viewBox="0 0 1200 620" role="img" aria-labelledby="title desc">
+  <title id="title">인터페이스 다중 구현과 상속</title>
+  <desc id="desc">SmartTv 클래스는 Remocon과 Search를 함께 구현하며, C 인터페이스는 A와 B 인터페이스를 함께 상속한다.</desc>
+  <defs><marker id="arrow" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto"><path d="M0,0 L12,6 L0,12 z" fill="#667085"/></marker></defs>
+  <rect width="1200" height="620" rx="28" fill="#F7F9FC"/>
+  <text x="600" y="64" text-anchor="middle" font-family="Pretendard, Noto Sans KR, sans-serif" font-size="34" font-weight="700" fill="#192230">인터페이스 여러 개 구현하고 상속하기</text>
+  <rect x="70" y="108" width="500" height="440" rx="22" fill="#FFFFFF" stroke="#B8CCF5" stroke-width="2"/>
+  <rect x="630" y="108" width="500" height="440" rx="22" fill="#FFFFFF" stroke="#CDC3F4" stroke-width="2"/>
+  <text x="320" y="154" text-anchor="middle" font-family="Pretendard, Noto Sans KR, sans-serif" font-size="25" font-weight="700" fill="#244B91">클래스의 다중 구현</text>
+  <text x="880" y="154" text-anchor="middle" font-family="Pretendard, Noto Sans KR, sans-serif" font-size="25" font-weight="700" fill="#57439A">인터페이스의 다중 상속</text>
+  <rect x="120" y="205" width="180" height="68" rx="15" fill="#EAF1FF" stroke="#B8CCF5" stroke-width="2"/>
+  <rect x="340" y="205" width="180" height="68" rx="15" fill="#E8F6F0" stroke="#A8D9C1" stroke-width="2"/>
+  <text x="210" y="247" text-anchor="middle" font-family="Pretendard, Noto Sans KR, sans-serif" font-size="21" font-weight="700" fill="#244B91">Remocon</text>
+  <text x="430" y="247" text-anchor="middle" font-family="Pretendard, Noto Sans KR, sans-serif" font-size="21" font-weight="700" fill="#287453">Search</text>
+  <path d="M210 273l85 98M430 273l-85 98" fill="none" stroke="#667085" stroke-width="4" marker-end="url(#arrow)"/>
+  <rect x="190" y="380" width="260" height="78" rx="17" fill="#F0EDFF" stroke="#CDC3F4" stroke-width="2"/>
+  <text x="320" y="428" text-anchor="middle" font-family="Pretendard, Noto Sans KR, sans-serif" font-size="24" font-weight="700" fill="#57439A">SmartTv</text>
+  <text x="320" y="500" text-anchor="middle" font-family="Pretendard, Noto Sans KR, sans-serif" font-size="17" fill="#667085">implements Remocon, Search</text>
+  <rect x="690" y="205" width="170" height="68" rx="15" fill="#EAF1FF" stroke="#B8CCF5" stroke-width="2"/>
+  <rect x="900" y="205" width="170" height="68" rx="15" fill="#E8F6F0" stroke="#A8D9C1" stroke-width="2"/>
+  <text x="775" y="247" text-anchor="middle" font-family="Pretendard, Noto Sans KR, sans-serif" font-size="21" font-weight="700" fill="#244B91">A</text>
+  <text x="985" y="247" text-anchor="middle" font-family="Pretendard, Noto Sans KR, sans-serif" font-size="21" font-weight="700" fill="#287453">B</text>
+  <path d="M775 273l85 98M985 273l-85 98" fill="none" stroke="#667085" stroke-width="4" marker-end="url(#arrow)"/>
+  <rect x="760" y="380" width="240" height="78" rx="17" fill="#F0EDFF" stroke="#CDC3F4" stroke-width="2"/>
+  <text x="880" y="428" text-anchor="middle" font-family="Pretendard, Noto Sans KR, sans-serif" font-size="24" font-weight="700" fill="#57439A">C extends A, B</text>
+  <text x="880" y="500" text-anchor="middle" font-family="Pretendard, Noto Sans KR, sans-serif" font-size="17" fill="#667085">C를 구현하면 A와 B의 메서드도 포함</text>
+</svg>
